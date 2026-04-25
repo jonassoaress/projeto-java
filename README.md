@@ -32,4 +32,4 @@ O sistema conta com uma classe `Principal` (`App.java`) que executa sequencialme
 1. Certifique-se de ter o **JDK** instalado na sua máquina.
 2. Clone este repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+   git clone https://github.com/jonassoaress/projeto-java
